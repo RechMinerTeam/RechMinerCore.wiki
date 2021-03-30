@@ -1,1 +1,1 @@
-[Useful links](/wiki/links)
+[Useful links](/RechMinerTeam/RechMinerCore/wiki/Useful-links)
